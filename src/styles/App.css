@@ -1,0 +1,113 @@
+.calculator {
+    width: 400px;
+    margin: 100px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    position: relative;
+    box-sizing: border-box;
+    background: #000000;
+  }
+  
+  .history {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    font-size: 2rem;
+    color: #888;
+    max-height: 100px;
+    overflow-y: scroll;
+    width: 90%;
+    white-space: nowrap;
+    text-align: left;
+  
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  
+  .history::-webkit-scrollbar {
+    display: none;
+  }
+  
+  .history p {
+    margin: 0;
+    padding: 0;
+  }
+  
+  .display {
+    display: flex;
+    background: #585657;
+    color: #fff;
+    font-size: 5rem;
+    align-items: flex-end;
+    padding: 10px 40px 10px 10px;    
+    height: 200px;
+    box-sizing: border-box;
+    justify-content: flex-end;
+    align-items: flex-end;
+  }
+  
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0px;
+    margin-top: 30px;
+    margin-left: 20px;
+  }
+  
+  button {
+    font-size: 1.5rem;
+    border: none;
+    background: #a5a5a5;
+    cursor: pointer;
+    color: white;
+    transition: background 0.3s ease;
+    border-radius: 50%;
+    aspect-ratio: 1;
+    width: 60px;
+    height: 60px;
+    margin-top: 20px;
+  }
+
+  button.double {
+    grid-column: span 2;
+    width: 150px;
+    height: 60px;
+    margin-bottom: 20px;
+  }
+  
+  button.oval {
+    border-radius: 50px;
+    aspect-ratio: 3/1;
+
+  }
+  
+  button:hover {
+    background: #e0e0e0;
+  }
+  
+  button:active {
+    background: #ccc;
+  }
+  
+  button:nth-child(4), button:nth-child(8), button:nth-child(12), button:nth-child(16), button:nth-child(18) {
+    background: #ffa500;
+  }
+
+  button:nth-child(3) {
+    background: #856241;
+  }
+
+  button:nth-child(3):hover {
+    background: #8d7156;
+  }
+  
+  button:nth-child(4):hover, button:nth-child(8):hover, button:nth-child(12):hover, button:nth-child(16):hover, button:nth-child(18):hover {
+    background: #ff8c00;
+  }
+  
+  .double{
+    grid-column: span 2;
+  }
+  

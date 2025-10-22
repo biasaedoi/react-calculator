@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "es6",                    // Target modern JavaScript (ES6+)
+    "module": "esnext",                 // Use ES modules
+    "jsx": "react-jsx",                 // Support JSX syntax
+    "strict": true,                     // Enable all strict type-checking options
+    "esModuleInterop": true,            // Allow importing CommonJS modules
+    "skipLibCheck": true,               // Skip library checking for faster compilation
+    "moduleResolution": "node",         // Resolve modules like Node.js
+    "allowJs": true,                    // Allow JavaScript files in the project
+    "outDir": "./dist",                 // Specify output directory
+    "rootDir": "./src"                  // Specify source directory
+  },
+  "include": ["src"],                   // Include all files in the src directory
+  "exclude": ["node_modules"]           // Exclude dependencies
+}
